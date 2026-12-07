@@ -31,6 +31,7 @@ npx -y skills add enzosrs/system-design-skill -y
 - [1-Click Install (`npx`)](#1-click-install-npx)
 - [Why Use System Designer Pro?](#why-use-system-designer-pro)
 - [How It Works](#how-it-works)
+- [What Can This Skill Do?](#what-can-this-skill-do)
 - [Supported AI Agents](#supported-ai-agents)
 - [Core Capabilities & Key Features](#core-capabilities-and-key-features)
 - [Quick Start & Installation (`add-skill`)](#quick-start-and-installation-add-skill)
@@ -39,7 +40,6 @@ npx -y skills add enzosrs/system-design-skill -y
 - [Usage Guide & Prompt Cookbook](#usage-guide-and-prompt-cookbook)
 - [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 - [Repository Structure](#repository-structure)
-- [SEO Keywords & GitHub Topics](#seo-keywords-and-github-topics)
 - [Contributing, Community & License](#contributing-community-and-license)
 
 ---
@@ -76,6 +76,24 @@ Default AI assistants often jump straight to recommending Kafka, 15 microservice
       ▼
 5. Delivers Mermaid Diagrams, Storage & Sharding Keys, Failure Table, and Phased ADRs
 ```
+
+### How It Activates & Operates Inside Your Agent
+1. **Trigger Detection:** Mention scaling, architecture, database sharding, caching, queues, Edge Workers, or AI/RAG (`"design a system for 100K users"`, `"how do I shard orders?"`) and the agent loads `SKILL.md` automatically.
+2. **Dynamic Reference Loading:** Based on your exact problem, it pulls only the relevant deep-dive playbook (`scale-roadmap-0-to-1t.md`, `distributed-fundamentals-a-to-z.md`, `big-tech-case-blueprints.md`, etc.) instead of generic guesswork.
+3. **Scope-Matched Output:** Short architectural questions get a concise trade-off table & recommendation; full system prompts generate end-to-end math, diagrams, schemas, failure mitigations, and ADRs.
+
+---
+
+## What Can This Skill Do?
+
+| Real Task You Give It | What This Skill Actually Produces |
+| :--- | :--- |
+| **Scale Roadmap (`0 -> 1T`)** | Exact bottlenecks & architecture stack for `0-1K`, `1K-100K`, `100K-1M`, `10M-100M`, `1B+ DAU`, and `1T+ events`—without premature microservices. |
+| **Back-of-the-Envelope Math** | DAU/MAU to Average & Peak QPS, read/write split, 1–5 year DB storage growth, RAM cache size, and monthly cloud cost estimates. |
+| **Visual Diagrams & Data Flows** | Clean Mermaid `flowchart` / `sequenceDiagram` blueprints or interactive HTML architecture explorers showing every hop cleanly. |
+| **Database & Consistency Design** | Postgres/MySQL indexing, PgBouncer pooling, composite sharding keys (`tenant_id`), double-entry financial ledgers, Sagas, and Transactional Outbox. |
+| **Modern AI / RAG & Edge Compute** | LLM Gateway rate limits, semantic prompt cache, ACL-safe hybrid vector retrieval, Temporal/durable agents, and Cloudflare Workers + Durable Objects. |
+| **Failure & Blast-Radius Defense** | Bounded timeouts, jittered backoff retries, circuit breakers, load shedding, DLQs, and multi-region Cell-based isolation plans. |
 
 ---
 
@@ -217,17 +235,6 @@ system-designer-pro/
     ├── scale-and-reliability.md                 # Timeouts, retries, circuit breakers, load shedding, SLOs
     ├── scale-roadmap-0-to-1t.md                 # Complete Tier 0 through Tier 6 scaling roadmap
     └── system-designer-mindset.md               # Staff+ heuristics, checklists & anti-patterns
-```
-
----
-
-## SEO Keywords & GitHub Topics
-
-```text
-system-design, distributed-systems, software-architecture, scalability, high-availability,
-database-sharding, cap-theorem, consistent-hashing, microservices, caching, kafka,
-cloudflare-workers, durable-objects, ai-architecture, rag-architecture, agent-skill,
-claude-code-skill, antigravity-skill, cursor-skill, skills-sh
 ```
 
 ---
