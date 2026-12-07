@@ -118,6 +118,16 @@ npx skills add enzosrs/system-design-skill --global
 git clone https://github.com/enzosrs/system-design-skill.git ~/.agents/skills/system-designer-pro
 ```
 
+### Option 3: One-Command Windows Installer (`setup.ps1`)
+
+Clone anywhere and run `setup.ps1` to copy the skill into Antigravity (`~/.agents/skills`) and any detected AI client (`~/.claude`, `~/.cursor`, `~/.codex`):
+
+```powershell
+git clone https://github.com/enzosrs/system-design-skill.git
+cd system-design-skill
+powershell -ExecutionPolicy Bypass -File .\scripts\setup.ps1
+```
+
 ---
 
 ## Setup & Prerequisites
@@ -183,6 +193,8 @@ system-designer-pro/
 ├── README.md                                    # Installation, setup, cookbook & documentation
 ├── LICENSE                                      # MIT License
 ├── .gitignore
+├── scripts/
+│   └── setup.ps1                                # One-command skill installer for all AI clients
 └── references/
     ├── architecture-patterns.md                 # Monolith seams, CQRS, Sagas, Outbox, Event Buses
     ├── big-tech-case-blueprints.md              # Feed, Chat, Ledger, H3, Video, Cells, AI/RAG, Edge DO
