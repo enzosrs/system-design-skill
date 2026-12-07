@@ -12,8 +12,23 @@
 
 ---
 
+## 1-Click Install (`npx`)
+
+> **Zero setup required** — works immediately across Antigravity, Claude Code, Codex, Cursor & OpenCode.
+
+```bash
+# 1-Click Global Install (All Detected AI Agents)
+npx -y skills add enzosrs/system-design-skill -g -y
+
+# Or install into the current project workspace only
+npx -y skills add enzosrs/system-design-skill -y
+```
+
+---
+
 ## Table of Contents
 
+- [1-Click Install (`npx`)](#1-click-install-npx)
 - [Why Use System Designer Pro?](#why-use-system-designer-pro)
 - [How It Works](#how-it-works)
 - [Supported AI Agents](#supported-ai-agents)
